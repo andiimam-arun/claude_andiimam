@@ -185,6 +185,7 @@ bash scripts/schedule-mac.sh install
 Berjalan setiap Senin 06:30 (bila Mac tidur, dijalankan saat bangun). Perintah lain: `status`, `run-now`, `remove`. Log ada di `data/logs/db-update.log`. Mac harus menyala dan terhubung internet; di server kampus nanti cukup memakai `cron` untuk perintah `npm run db:update` yang sama.
 
 **Pengaman otomatis** (supaya berkas rusak tidak merusak data):
+
 - Berkas identik dilewati ("tidak berubah").
 - Jumlah baris turun lebih dari 20% dibanding data aktif → **ditolak**, data lama tetap dipakai. Berkas Scopus yang ditolak dipindahkan ke `rejected/`.
 - Berkas Scopus yang lebih lama daripada data aktif ditolak.
@@ -196,6 +197,7 @@ Berjalan setiap Senin 06:30 (bila Mac tidur, dijalankan saat bangun). Perintah l
 ### 6.2 Kapan Peninjau benar-benar perlu bekerja
 
 Halaman **Persetujuan Tertunda** kini terbagi dua:
+
 - **Perlu perhatian:** ada penilaian yang tidak HIJAU, sumber bertentangan, domain tidak cocok, sinyal jurnal dibajak, atau penilaian perlu diperbarui. Ditinjau satu per satu, bukti manual ditambahkan bila perlu.
 - **Bersih:** jurnal, tujuan, dan administratif semuanya HIJAU. Kepala Unit dapat mencentang dan menekan **Setujui yang dicentang**. Setiap permohonan dinilai ulang saat disetujui; yang sudah tidak sepenuhnya HIJAU dilewati (tidak pernah di-override), dan tiap persetujuan tercatat atas nama Kepala.
 
