@@ -32,6 +32,9 @@ Mode ditentukan oleh `APP_MODE` di file `.env`. Jangan mencampur database DEMO d
 3. Ganti kata sandi sementara pada login pertama.
 4. Pilih bahasa (Indonesia/English) di sudut layar. **Keluar** ada di bagian bawah menu kiri.
 
+
+![Gambar 1. Halaman masuk. Pilih bahasa di pojok layar bila perlu.](img/01-login.png){width=100%}
+
 ### 1.4 Empat penilaian yang selalu terpisah
 
 Aplikasi sengaja **tidak** menggabungkan semuanya menjadi satu skor:
@@ -60,6 +63,14 @@ Aturan penting:
 - **Accepted (Scopus) ≠ aktif.** Jurnal yang diterima belum tentu sudah terindeks.
 - **Terindeks ≠ situs yang diajukan asli ≠ klirens terpenuhi.** Ketiganya diperiksa terpisah.
 
+### 1.6 Mengenal layar utama
+
+Menu di sebelah kiri menyesuaikan peran Anda. Bilah ungu di atas menunjukkan **lingkungan** (DEMO atau PILOT), dan bilah kuning menunjukkan bahwa kebijakan yang aktif masih kebijakan demonstrasi. Halaman **Ikhtisar** merangkum jumlah jurnal per status, permohonan yang menunggu, dan aktivitas terbaru.
+
+![Gambar 2. Ikhtisar untuk Kepala Unit (data demonstrasi fiktif).](img/02-ikhtisar.png){width=100%}
+
+> **Tentang tangkapan layar.** Semua tangkapan layar diambil dari lingkungan DEMO. Datanya fiktif, kecuali hasil pencarian Scopus dan hasil DOAJ/Crossref untuk *Scientific Reports*, yang berasal dari sumber publik. Tampilan di PILOT sama, tanpa data fiktif.
+
 ---
 
 ## Bab 2. Panduan Mahasiswa
@@ -69,6 +80,11 @@ Aturan penting:
 3. Unggah dokumen pendukung bila diminta (surat penerimaan, bukti pembayaran, dsb.).
 4. Kirim. Status permohonan dapat dilihat di halaman yang sama.
 5. Setelah disetujui, surat tersedia di **Surat Klirens** dan dapat diunduh sebagai PDF. Surat memuat **kode QR** untuk verifikasi keaslian.
+
+
+![Gambar 3. Beranda mahasiswa: daftar permohonan dan statusnya.](img/19-mahasiswa-beranda.png){width=100%}
+
+![Gambar 4. Formulir permohonan baru.](img/20-permohonan-baru.png){width=100%}
 
 Jika permohonan ditolak atau ditahan, alasan ditampilkan. Mahasiswa dapat memperbaiki data dan mengajukan ulang.
 
@@ -84,9 +100,21 @@ Jika permohonan ditolak atau ditahan, alasan ditampilkan. Mahasiswa dapat memper
 4. Jalankan. Aplikasi memeriksa: ISSN (termasuk digit pemeriksa), kecocokan penerbit, DOAJ dan Crossref (langsung, bila tersedia), data Scopus yang diimpor, daftar rujukan lain, dan anomali (misalnya domain mencurigakan, klaim indeks tanpa bukti).
 5. Hasil muncul di halaman investigasi dengan **alasan per temuan** dan tautan bukti.
 
+
+![Gambar 5. Formulir investigasi. Saat mengetik nama, saran dari database Scopus muncul otomatis.](img/03-investigasi-baru.png){width=100%}
+
+![Gambar 6. Hasil investigasi: empat penilaian terpisah, alasan, linimasa bukti, dan kartu verifikasi indeksasi.](img/04-hasil-investigasi.png){width=100%}
+
 ### 3.2 Journal Passport
 
 **Journal Passport** adalah profil satu jurnal: identitas, bukti terkumpul, alamat situs yang pernah dinilai, dan riwayat penilaian. Buka dari menu **Journal Passport**. Semua perubahan tercatat di **Riwayat Penilaian**.
+
+
+![Gambar 7. Daftar Journal Passport.](img/05-journal-passport-daftar.png){width=100%}
+
+![Gambar 8. Detail satu Journal Passport.](img/06-journal-passport-detail.png){width=100%}
+
+![Gambar 9. Riwayat Penilaian: setiap penilaian tersimpan dan tidak ditimpa.](img/07-riwayat-penilaian.png){width=100%}
 
 ### 3.3 Tinjauan Bukti
 
@@ -98,6 +126,9 @@ Menu **Tinjauan Bukti** berisi bukti yang butuh keputusan manusia (laporan belum
 
 Setiap tindakan dicatat dengan nama dan waktu. Jangan menerima bukti hanya karena "terlihat meyakinkan".
 
+
+![Gambar 10. Tinjauan Bukti: bukti yang butuh keputusan manusia.](img/11-tinjauan-bukti.png){width=100%}
+
 ### 3.4 Mengusulkan keputusan
 
 Dari halaman investigasi atau permohonan, pilih rekomendasi dan tulis alasan. Usulan masuk ke **Persetujuan Tertunda** untuk Kepala Unit.
@@ -105,6 +136,17 @@ Dari halaman investigasi atau permohonan, pilih rekomendasi dan tulis alasan. Us
 ### 3.5 Validasi Dunia Nyata
 
 Menu **Validasi Dunia Nyata** dipakai untuk menguji ketepatan aplikasi: Anda mencatat kasus nyata, hasil aplikasi, dan hasil penilaian manual yang independen. Tujuannya mengukur kesesuaian sebelum aplikasi diandalkan. Saat ini jumlah kasus validasi nyata masih nol; target pilot ditentukan di `docs/REAL_WORLD_VALIDATION.md`.
+
+### 3.6 Permohonan mahasiswa (sisi peninjau)
+
+Menu **Permohonan Mahasiswa** menampilkan semua permohonan. Buka satu permohonan untuk melihat dokumen, daftar periksa, penilaian jurnal, dan tindakan yang tersedia.
+
+![Gambar 11. Daftar permohonan mahasiswa.](img/09-permohonan-daftar.png){width=100%}
+
+![Gambar 12. Detail permohonan: penilaian jurnal, daftar periksa dokumen, dan tindakan peninjauan.](img/10-permohonan-detail.png){width=100%}
+
+
+![Gambar 13. Validasi Dunia Nyata (kasus yang tampil berlabel fiktif).](img/08-validasi-dunia-nyata.png){width=100%}
 
 ---
 
@@ -117,6 +159,18 @@ Menu **Validasi Dunia Nyata** dipakai untuk menguji ketepatan aplikasi: Anda men
 5. Aplikasi menerapkan aturan konservatif: bila ada ketidakpastian, aplikasi **tidak** merekomendasikan persetujuan otomatis.
 
 Halaman **Pengaturan & Kebijakan** memuat aturan penilaian. Ubah hanya setelah rapat tim; setiap perubahan dicatat.
+
+### 4.1 Layar yang Anda pakai
+
+![Gambar 14. Persetujuan Tertunda: kasus "Perlu perhatian" di atas, kasus "Bersih" di bawah dengan tombol persetujuan sekaligus.](img/12-persetujuan-tertunda.png){width=100%}
+
+![Gambar 15. Daftar Surat Klirens.](img/13-surat-klirens-daftar.png){width=100%}
+
+![Gambar 16. Surat klirens yang diterbitkan, dengan kode verifikasi publik dan riwayat persetujuan.](img/14-surat-klirens-detail.png){width=100%}
+
+![Gambar 17. Analitik & Laporan.](img/15-analitik.png){width=100%}
+
+![Gambar 18. Pengaturan & Kebijakan: identitas surat, kebijakan, dan retensi.](img/18-pengaturan.png){width=100%}
 
 ---
 
@@ -176,6 +230,9 @@ Pembaruan dijalankan dengan tombol **Perbarui sekarang** (Sumber Rujukan) atau l
 npm run db:update
 ```
 
+
+![Gambar 19. Sumber Rujukan: umur data, tombol Perbarui sekarang, status integrasi, dan riwayat dataset.](img/17-sumber-rujukan.png){width=100%}
+
 **Menjadwalkan di Mac (sekali saja):**
 
 ```bash
@@ -224,6 +281,9 @@ Bila pencarian langsung ke DOAJ gagal, investigasi memakai CSV DOAJ yang diunduh
 5. Setiap hasil menyebut: "berdasarkan impor <bulan tahun>". Data yang lebih tua dari impor terbaru harus dibaca dengan hati-hati.
 
 Uji sederhana setelah impor: cari "Scientific Reports". Hasil yang benar: Source ID 21100200805, E-ISSN 2045-2322, Active, 2011–2026, Nature Research / Springer Nature.
+
+
+![Gambar 20. Database Scopus: pencarian dan riwayat impor.](img/16-database-scopus.png){width=100%}
 
 ### 6.6 Urutan yang disarankan
 

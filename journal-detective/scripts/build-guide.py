@@ -42,7 +42,7 @@ Universitas Hasanuddin — Unit Manajemen Publikasi (PMU)
 '''
 tmp = Path(tempfile.mkdtemp())
 (tmp / "g.md").write_text(cover + body)
-subprocess.run(["pandoc", str(tmp / "g.md"), "-f", "markdown+pipe_tables+fenced_divs+raw_attribute", "-o", str(tmp / "raw.docx")], check=True)
+subprocess.run(["pandoc", str(tmp / "g.md"), "-f", "markdown+pipe_tables+fenced_divs+raw_attribute", "--resource-path", str(root / "docs"), "-o", str(tmp / "raw.docx")], check=True)
 d = Document(str(tmp / "raw.docx"))
 for s in d.sections:
     s.left_margin = s.right_margin = Cm(2.2); s.top_margin = s.bottom_margin = Cm(2.0)
@@ -80,6 +80,9 @@ for tb in d.tables:
                 p.paragraph_format.space_after = Pt(2)
                 for r in p.runs: r.font.size = Pt(9.5)
 for p in d.paragraphs:
+    if p.style.name in ("Image Caption", "Captioned Figure", "Figure"):
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        for r in p.runs: r.font.size = Pt(9); r.italic = True
     if p.style.name == "Heading 2" and p.text.startswith("Bab ") and not p.text.startswith("Bab 1."):
         p.paragraph_format.page_break_before = True
 fp = d.sections[0].footer.paragraphs[0]; fp.alignment = 1

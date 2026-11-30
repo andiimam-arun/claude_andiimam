@@ -3,6 +3,7 @@ import { requireRole } from "@/lib/auth/session";
 import { getT } from "@/lib/i18n/server";
 import { listDatasets, DATASET_KINDS } from "@/lib/services/reference";
 import { importDatasetAction, toggleDatasetAction, runDbUpdateAction } from "@/app/actions/admin";
+import path from "node:path";
 import { updateStatus, scopusInbox } from "@/lib/services/dbUpdate";
 import { Card, CardBody, CardHeader, PageHeader, Notice } from "@/components/ui/card";
 import { Pill } from "@/components/StatusBadge";
@@ -45,7 +46,7 @@ export default async function Sources({ searchParams }: { searchParams: Promise<
               {f.checkedAt && <div className="text-xs text-slate-500">{L ? "Pemeriksaan terakhir" : "Last check"}: {fmtDate(f.checkedAt, true)} — {f.lastOutcome}: {String(f.lastDetail).slice(0, 160)}</div>}</div>
             <Pill tone={f.state === "OK" ? "green" : "amber"}>{f.state === "OK" ? (L ? "Terkini" : "Current") : f.state === "STALE" ? (L ? `Kedaluwarsa (> ${f.thresholdDays} hari)` : `Stale (> ${f.thresholdDays} days)`) : (L ? "Belum ada" : "Missing")}</Pill></li>))}</ul>
           {canImport && <form action={runDbUpdateAction} className="mt-3 flex flex-wrap items-center gap-3"><button className="btn-primary" type="submit">{L ? "Perbarui sekarang" : "Update now"}</button>
-            <span className="text-xs text-slate-500">{L ? "Scopus: letakkan berkas .xlsx baru (mis. ext_list_Dec_2026.xlsx) di " : "Scopus: drop the new .xlsx (e.g. ext_list_Dec_2026.xlsx) in "}<code>{scopusInbox()}</code>{L ? ". Mengunduh DOAJ ±26 MB; dapat memakan satu menit." : ". Downloads DOAJ (~26 MB); may take a minute."}</span></form>}
+            <span className="text-xs text-slate-500">{L ? "Scopus: letakkan berkas .xlsx baru (mis. ext_list_Dec_2026.xlsx) di " : "Scopus: drop the new .xlsx (e.g. ext_list_Dec_2026.xlsx) in "}<code>{(() => { const r = path.relative(process.cwd(), scopusInbox()); return r && !r.startsWith("..") ? r : scopusInbox(); })()}</code>{L ? ". Mengunduh DOAJ ±26 MB; dapat memakan satu menit." : ". Downloads DOAJ (~26 MB); may take a minute."}</span></form>}
         </CardBody></Card>
       <Card className="mb-6"><CardHeader title={L ? "Status integrasi" : "Integration status"} /><ul className="divide-y divide-slate-100">{SOURCES.map((s) => (
         <li key={s.name} className="flex flex-wrap items-start gap-3 px-5 py-3"><div className="min-w-[220px] flex-1"><div className="text-sm font-semibold">{s.name}</div><div className="text-xs text-slate-600">{L ? s.id : s.en}</div>
