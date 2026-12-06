@@ -193,6 +193,8 @@ Lingkar pinggang di ketujuh sekolah diukur oleh tim yang sama dengan prosedur ya
 6. **Kategori risiko.** Rendah, sedang, dan tinggi ditentukan dari tertil perkiraan risiko pada sampel penelitian.
 7. **Pelaporan.** Mengikuti pedoman TRIPOD untuk model prediksi (Collins dkk., 2015).
 
+> **Hubungan dengan model analisis utama.** Analisis utama penelitian TRG 2026 memakai 9 prediktor yang ditetapkan sejak awal, termasuk kepatuhan terhadap MBG. Model kalkulator dikembangkan dari model tersebut dengan dua perubahan. Pertama, kepatuhan MBG dikeluarkan karena hubungannya dengan obesitas sentral tidak konsisten dan sangat dipengaruhi perbedaan antarsekolah. Kedua, social jetlag, layar sebelum tidur, dan frekuensi minuman manis ditambahkan karena kaitannya dengan obesitas pada anak dan remaja sudah dikenal dalam literatur. Penambahan ketiga faktor ini bersifat eksploratif dan dilakukan setelah analisis utama, sehingga hasilnya perlu dikonfirmasi pada data lain.
+
 ## 3.3 Dua model dalam satu kalkulator
 
 | | Model umum | Model terintegrasi |
@@ -210,7 +212,7 @@ AUC menggambarkan kemampuan model membedakan siswa yang mengalami dan tidak meng
 
 ## 3.4 Temuan utama yang mendasari kalkulator
 
-Dalam model multivariat (Lampiran B), tiga faktor berhubungan bermakna dengan obesitas sentral:
+Dalam model kalkulator (Lampiran B), tiga faktor berhubungan bermakna dengan obesitas sentral. Temuan ini berasal dari analisis eksploratif dan belum dikonfirmasi pada data lain.
 
 - **Social jetlag.** Setiap tambahan 1 jam social jetlag berhubungan dengan peluang obesitas sentral 1,6 kali lebih tinggi. Temuan ini tetap bermakna setelah 67 siswa dengan data tidur yang meragukan dikeluarkan dari analisis.
 - **Frekuensi jajan.** Setiap tambahan 1 kali jajan per hari berhubungan dengan peluang 1,14 kali lebih tinggi.
@@ -650,7 +652,7 @@ Nilai acuan untuk kotak "Apa yang menggeser risiko" adalah jajan 2,8 kali/hari, 
 
 # Lampiran B. Hasil Analisis Multivariat {.lampiran}
 
-Regresi logistik obesitas sentral (WHtR ≥ 0,5), model umum sebelum penyusutan, n = 337, kasus = 72.
+Regresi logistik obesitas sentral (WHtR ≥ 0,5), model kalkulator (model umum, 11 prediktor) sebelum penyusutan, n = 337, kasus = 72. Analisis ini bersifat eksploratif (lihat Bab 3.2).
 
 | Faktor | aOR | IK 95% | p |
 |---|---|---|---|
