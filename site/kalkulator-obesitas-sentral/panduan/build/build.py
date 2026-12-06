@@ -121,7 +121,7 @@ cover = f'''
   </div>
   <div class="tape">{TAPE}</div>
   <div class="cv-bottom">
-    <div class="cv-auth">Andi Imam Arundhana Thahir · Rahayu Indriasari · Laksmi Trisasmita · Mu Li · Muflih · Ilmi</div>
+    <div class="cv-auth">Andi Imam Arundhana Thahir · Rahayu Indriasari · Laksmi Trisasmita</div>
     <div class="cv-ed">Edisi pertama · Makassar, 2026</div>
   </div>
 </section>
@@ -130,7 +130,7 @@ cover = f'''
   <div class="tp-kicker">Buku Panduan</div>
   <h1 class="tp-title">Kalkulator Risiko Obesitas Sentral Remaja</h1>
   <div class="tp-sub">Alat skrining awal berbasis perilaku dan keluarga untuk siswa SMP</div>
-  <div class="tp-auth">Andi Imam Arundhana Thahir<br>Rahayu Indriasari<br>Laksmi Trisasmita<br>Mu Li<br>Muflih<br>Ilmi</div>
+  <div class="tp-auth">Andi Imam Arundhana Thahir<br>Rahayu Indriasari<br>Laksmi Trisasmita</div>
   <div class="tp-pub"><div class="cv-logos small"><span><img src="{LOGO_U}"></span><span><img src="{LOGO_I}"></span></div>
   OCN-RG · Fakultas Kesehatan Masyarakat<br>Universitas Hasanuddin<br>Makassar, 2026</div>
 </section>'''
@@ -305,6 +305,6 @@ if len(pages) % 2 == 0: pages.append(blank_doc.pages[0])   # back cover must lan
 pages += list(back_doc.pages)
 doc = front_doc.copy(pages)
 doc.metadata.title = 'Buku Panduan Kalkulator Risiko Obesitas Sentral Remaja'
-doc.metadata.authors = ['Andi Imam Arundhana Thahir', 'Rahayu Indriasari', 'Laksmi Trisasmita', 'Mu Li', 'Muflih', 'Ilmi']
+doc.metadata.authors = ['Andi Imam Arundhana Thahir', 'Rahayu Indriasari', 'Laksmi Trisasmita']
 doc.write_pdf(str(OUT))
 print('front', len(front_doc.pages), 'body', len(body_doc.pages), 'total', len(pages))

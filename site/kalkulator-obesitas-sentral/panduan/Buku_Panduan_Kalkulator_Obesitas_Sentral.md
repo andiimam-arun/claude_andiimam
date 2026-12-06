@@ -13,9 +13,6 @@ Alat skrining awal berbasis perilaku dan keluarga untuk siswa SMP
 Andi Imam Arundhana Thahir
 Rahayu Indriasari
 Laksmi Trisasmita
-Mu Li
-Muflih
-Ilmi
 
 **Diterbitkan oleh**
 Obesity and Child Nutrition Research Group (OCN-RG)
@@ -32,7 +29,7 @@ Versi kalkulator: 2.0
 ISBN: dalam proses
 
 **Cara mengutip**
-Thahir AIA, Indriasari R, Trisasmita L, Li M, Muflih, Ilmi. *Buku Panduan Kalkulator Risiko Obesitas Sentral Remaja: Alat Skrining Awal Berbasis Perilaku dan Keluarga untuk Siswa SMP.* Makassar: OCN-RG, Fakultas Kesehatan Masyarakat, Universitas Hasanuddin; 2026.
+Thahir AIA, Indriasari R, Trisasmita L. *Buku Panduan Kalkulator Risiko Obesitas Sentral Remaja: Alat Skrining Awal Berbasis Perilaku dan Keluarga untuk Siswa SMP.* Makassar: OCN-RG, Fakultas Kesehatan Masyarakat, Universitas Hasanuddin; 2026.
 
 **Hak cipta** © 2026 OCN-RG Universitas Hasanuddin. Buku ini boleh diperbanyak dan dibagikan untuk keperluan pendidikan dan pelayanan kesehatan yang tidak bersifat komersial, dengan mencantumkan sumbernya. Penggunaan untuk tujuan komersial memerlukan izin tertulis dari penerbit.
 
@@ -806,7 +803,3 @@ Pesan berikut dapat dipakai saat membahas faktor teratas di kotak "Apa yang meng
 **Rahayu Indriasari** adalah dosen Departemen Ilmu Gizi, Fakultas Kesehatan Masyarakat, Universitas Hasanuddin.
 
 **Laksmi Trisasmita** adalah dosen Departemen Ilmu Gizi, Fakultas Kesehatan Masyarakat, Universitas Hasanuddin.
-
-**Mu Li** adalah peneliti di The University of Sydney, Australia.
-
-**Muflih** dan **Ilmi** berasal dari Program Studi Ilmu Gizi, Fakultas Kesehatan Masyarakat, Universitas Hasanuddin.
