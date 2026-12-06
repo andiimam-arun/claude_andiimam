@@ -80,7 +80,7 @@ Penelitian ini dilaksanakan melalui skema Thematic Research Group (TRG) Universi
 - Model dikembangkan dari 7 SMP di Makassar dan belum diuji di tempat lain.
 
 **Alamat kalkulator**
-https://andiimam-arun.github.io/claude_andiimam/site/kalkulator-obesitas-sentral/
+https://andiimam-arun.github.io/claude_andiimam/
 
 # Daftar Isi {.unnumbered .toc}
 
@@ -224,7 +224,7 @@ Faktor lain, seperti layar sebelum tidur, minuman manis, pesan-antar daring, dan
 
 Kalkulator dapat dibuka di alamat berikut:
 
-- **Alamat utama:** https://andiimam-arun.github.io/claude_andiimam/site/kalkulator-obesitas-sentral/
+- **Alamat utama:** https://andiimam-arun.github.io/claude_andiimam/
 - **Alamat cadangan:** https://claude.ai/artifact/JF1gWRe4rm6gFKf9ViZkYc
 
 Kedua alamat menampilkan kalkulator yang sama.
@@ -757,13 +757,13 @@ Kode siswa: ................   Tanggal: ................   Pengisi: ............
 
 ## F.1 Berkas kalkulator
 
-Kalkulator berupa satu halaman HTML mandiri beserta dua berkas logo, yaitu `index.html`, `logo-unhas.png`, dan `logo-igrowright.png`. Berkas disimpan di repositori GitHub `andiimam-arun/claude_andiimam`, folder `site/kalkulator-obesitas-sentral/`.
+Kalkulator berupa satu halaman HTML mandiri beserta dua berkas logo, yaitu `index.html`, `logo-unhas.png`, dan `logo-igrowright.png`, ditambah PDF buku panduan di folder `panduan/`. Berkas yang tayang disimpan di repositori GitHub `andiimam-arun/claude_andiimam`, cabang `kalkulator-pages`. Cabang ini hanya berisi kalkulator, sehingga berkas lain di repositori tidak ikut tayang.
 
 ## F.2 Mengaktifkan GitHub Pages
 
 1. Buka repositori di GitHub, lalu pilih **Settings → Pages**.
 2. Pada **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih cabang utama repositori dan folder **/(root)**, lalu klik **Save**.
+3. Pilih cabang **kalkulator-pages** dan folder **/(root)**, lalu klik **Save**.
 4. Tunggu beberapa menit. Kalkulator dapat dibuka di alamat utama (Bab 4).
 
 ## F.3 Memperbarui model

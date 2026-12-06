@@ -17,7 +17,7 @@ Satu halaman statis. Tanpa build, tanpa database. Kalkulator tidak mengumpulkan,
 ## Membuka secara publik (GitHub Pages)
 
 Settings → Pages → Deploy from a branch → pilih cabang utama, folder `/(root)` → Save.
-Alamat: `https://andiimam-arun.github.io/claude_andiimam/site/kalkulator-obesitas-sentral/`
+Alamat: `https://andiimam-arun.github.io/claude_andiimam/` (ditayangkan dari cabang `kalkulator-pages`)
 
 ## Model
 

@@ -7,7 +7,7 @@ ROOT = pathlib.Path('/home/claude/results/panduan')
 TAPE = open('/home/claude/results/panduan/build/tape.svg').read()
 MD = ROOT / 'Buku_Panduan_Kalkulator_Obesitas_Sentral.md'
 OUT = ROOT / 'Buku_Panduan_Kalkulator_Obesitas_Sentral.pdf'
-URL = 'https://andiimam-arun.github.io/claude_andiimam/site/kalkulator-obesitas-sentral/'
+URL = 'https://andiimam-arun.github.io/claude_andiimam/'
 LOGO_U = '/home/claude/results/kalkulator/logo-unhas.png'
 LOGO_I = '/home/claude/results/kalkulator/logo-igrowright.png'
 
